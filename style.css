@@ -91,3 +91,44 @@
      object-fit: cover;
     }
 
+    .busca {
+     display: flex;
+     flex: 1;
+     max-width: 640px;
+     margin: 0 auto;
+    }
+
+    .campo-digite-aqui {
+     flex: 1;
+     min-width: 0;
+     padding: 10px 16px;
+     font-size: 16px;
+     color: white;
+     background: #121212;
+     border: 1px solid #303030;
+     border-right: none;
+     border-radius: 20px 0 0 20px;
+     outline: none;
+    }
+
+    .campo-digite-aqui:focus {
+     border-color: #3ea6ff;
+    }
+
+    .campo-digite-aqui::placeholder {
+     color: #888;
+    }
+
+    .botao-busca {
+     width: 64px;
+     background: #222;
+     color: white;
+     font-size: 16px;
+     border: 1px solid #303030;
+     border-radius: 0 20px 20px 0;
+     cursor: pointer;
+    }
+
+    .botao-busca:hover {
+     background: #333;
+    }
