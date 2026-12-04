@@ -26,3 +26,47 @@
     h1 {
         padding-top: 20px;
     }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 240px;
+      height: 100vh;
+      background: #1a1a1a;
+      padding: 20px;
+    }
+
+    .sidebar h2 {
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #ccc;
+      text-decoration: none;
+      padding: 12px;
+      border-radius: 6px;
+      margin-bottom: 4px;
+    }
+
+    .sidebar a:hover {
+      background: #333;
+      color: white;
+    }
+
+    .conteudo {
+      margin-left: 240px;
+      padding: 30px;
+    }
