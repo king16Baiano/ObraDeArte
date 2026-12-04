@@ -84,3 +84,10 @@
       padding: 30px;
     }
 
+    .logo {
+     height: 36px;
+     width: auto;
+     border-radius: 6px;
+     object-fit: cover;
+    }
+
