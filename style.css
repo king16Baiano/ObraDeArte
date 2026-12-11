@@ -124,18 +124,29 @@ body {
     opacity: 1;
 }
 
-
 .conteudo {
     margin-left: 70px;
     padding: 96px 24px 24px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 32px 16px;
 }
 
 .video {
     display: block;
     width: 100%;
-    max-width: 400px;    
     aspect-ratio: 16 / 9;
-    margin: 0;            
     border: none;
     border-radius: 12px;
+}
+
+.card h3 {
+    color: white;
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 14px;
 }
