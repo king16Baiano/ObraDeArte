@@ -80,8 +80,8 @@
     }
 
     .conteudo {
-      margin-left: 70px;
-      padding: 30px;
+      margin-left: 72px;
+      padding: 80px 24px 24px;
     }
 
     .logo {
@@ -131,4 +131,14 @@
 
     .botao-busca:hover {
      background: #333;
+    }
+
+    .video {
+      display: block;
+      width: 100%;
+      max-width: 960px;
+      aspect-ratio: 16 / 9;   
+      margin: 0 auto;       
+      border: none;
+      border-radius: 12px;  
     }
