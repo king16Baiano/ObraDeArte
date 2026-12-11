@@ -133,9 +133,9 @@ body {
 .video {
     display: block;
     width: 100%;
-    max-width: 960px;
+    max-width: 640px;    
     aspect-ratio: 16 / 9;
-    margin: 0 auto;
+    margin: 0;            
     border: none;
     border-radius: 12px;
 }
